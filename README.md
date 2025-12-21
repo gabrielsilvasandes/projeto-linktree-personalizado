@@ -45,4 +45,4 @@ Compatível com:
 ## 🧑‍💻 Autor
 
 **Gabriel Silva Sandes**
-**Desenvolvedor Front-End em formação**
+**Desenvolvedor Front-End e Designer Gráfico Freelancer**.
