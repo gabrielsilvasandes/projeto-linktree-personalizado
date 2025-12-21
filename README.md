@@ -2,7 +2,7 @@
 
 Página web simples e responsiva desenvolvida com **HTML5** e **CSS3**, criada para **centralizar links de redes sociais em um único lugar**, com foco em **design limpo**, **organização visual** e **boa experiência do usuário**.
 
-[https://gabrielsilvasandes.github.io/SEU-LINK-AQUI](https://gabrielsilvasandes.github.io/SEU-LINK-AQUI)
+https://gabrielsilvasandes.github.io/projeto-linktree-personalizado/
 
 ---
 
